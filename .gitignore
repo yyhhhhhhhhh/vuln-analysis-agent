@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# 私有数据
+*.key
+api_key.txt
+
+# 测试用 PDF 文档
+doc.pdf
+
+# Chroma 缓存
+chroma/
+.cache/
